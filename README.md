@@ -1,4 +1,4 @@
-<img width="1298" height="451" alt="image" src="https://github.com/user-attachments/assets/d2f374b3-ead9-4a77-9295-dabdb5eede18" /># Attention Mechanisms Benchmark
+# Attention Mechanisms Benchmark
 
 > Implementing and benchmarking Multi-Head Attention, Grouped Query Attention, and Sigmoid Attention from scratch in PyTorch — measuring speed and memory usage across sequence lengths up to 2048 tokens, on Personal Computer, to compare it with Industry Standards which are ran on A100 Graphics card.
 
